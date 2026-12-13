@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secretscan"
+version = "0.1.0"
+description = "Find leaked API keys, tokens and private keys in source code before they are pushed."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+secretscan = "secretscan.cli:main"
+
+[tool.setuptools]
+packages = ["secretscan"]
