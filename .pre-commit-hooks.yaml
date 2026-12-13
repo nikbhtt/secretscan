@@ -1,0 +1,6 @@
+- id: secretscan
+  name: secretscan
+  description: Block commits that contain API keys, tokens or private keys.
+  entry: secretscan
+  language: python
+  types: [text]
